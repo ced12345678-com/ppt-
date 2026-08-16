@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700;900&display=swap');
+      .bg { fill: #F7F4EE; }
+      .title { font-family: 'Noto Sans SC', system-ui, -apple-system, 'PingFang SC', 'Microsoft Yahei', sans-serif; font-weight:700; fill: #1F2B20; font-size:48px; }
+      .subtitle { font-family: 'Noto Sans SC', system-ui, sans-serif; fill:#6F6B66; font-size:20px; }
+      .group-label { font-family: 'Noto Sans SC', system-ui, sans-serif; fill:#1F2B20; font-size:20px; font-weight:700; }
+      .table-head { font-family: 'Noto Sans SC', system-ui, sans-serif; fill:#1F2B20; font-size:18px; font-weight:700; }
+      .table-text { font-family: 'Noto Sans SC', system-ui, sans-serif; fill:#1F2B20; font-size:18px; }
+      .table-num { font-family: 'Noto Sans SC', system-ui, sans-serif; fill:#1F2B20; font-size:18px; text-anchor:end; }
+      .profit { fill:#8A2B2B; font-weight:700; }
+      .muted { fill:#9A948D; font-size:14px; }
+      .divider { stroke:#E6E1DB; stroke-width:1; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect class="bg" x="0" y="0" width="1920" height="1080" />
+
+  <!-- Subtle paper texture (very light) -->
+  <g opacity="0.03">
+    <rect x="0" y="0" width="1920" height="1080" fill="#000"/>
+  </g>
+
+  <!-- Left decorative vertical color bar -->
+  <g>
+    <rect x="80" y="180" width="56" height="720" rx="8" fill="#F1F6F2" />
+    <!-- section markers as thin bands -->
+    <rect x="80" y="180" width="56" height="120" rx="6" fill="#F1F6F2" />
+    <rect x="80" y="300" width="56" height="120" rx="6" fill="#F6F4F1" />
+    <rect x="80" y="420" width="56" height="120" rx="6" fill="#F4F1F2" />
+    <rect x="80" y="540" width="56" height="120" rx="6" fill="#F7F5F3" />
+    <rect x="80" y="660" width="56" height="120" rx="6" fill="#EFF5FA" />
+    <!-- tiny leaf icon at top of bar -->
+    <g transform="translate(100,150) scale(0.7)">
+      <path d="M-10,10 C-20,-10 10,-40 30,-10 C40,10 10,30 -5,18 C-15,12 -6,12 -10,10 Z" fill="#BDB6AD"/>
+    </g>
+  </g>
+
+  <!-- Title and subtitle -->
+  <text x="220" y="120" class="title">彩云布朗茶业 · 茶礼价格总表</text>
+  <text x="220" y="155" class="subtitle">C端零售 & 渠道供货价分层</text>
+
+  <!-- Table container -->
+  <g transform="translate(220,200)">
+    <!-- Table background card (subtle) -->
+    <rect x="0" y="0" width="1280" height="720" rx="14" fill="#ffffff" stroke="#EFE9E2" stroke-width="1" />
+
+    <!-- Table header row -->
+    <g transform="translate(28,32)">
+      <text x="0" y="0" class="table-head">分层</text>
+      <text x="220" y="0" class="table-head">产品</text>
+      <text x="520" y="0" class="table-head" text-anchor="end">终端建议零售价</text>
+      <text x="760" y="0" class="table-head" text-anchor="end">渠道拿货价</text>
+      <text x="1000" y="0" class="table-head" text-anchor="end">渠道赚多少</text>
+    </g>
+
+    <!-- Horizontal line under header -->
+    <line x1="28" y1="48" x2="1252" y2="48" class="divider" />
+
+    <!-- Rows: start at y=78, rowHeight=48 with extra padding -->
+    <!-- 🌱 基础层 -->
+    <g transform="translate(0,78)">
+      <text x="0" y="0" class="group-label">🌱 基础层</text>
+
+      <g transform="translate(0,28)">
+        <text x="220" y="0" class="table-text">初见</text>
+        <text x="520" y="0" class="table-num">98元</text>
+        <text x="760" y="0" class="table-num">66元</text>
+        <text x="1000" y="0" class="table-num profit">32元（33%）</text>
+      </g>
+
+      <g transform="translate(0,28)">
+        <g transform="translate(0,68)">
+          <text x="220" y="0" class="table-text">初遇</text>
+          <text x="520" y="0" class="table-num">198元</text>
+          <text x="760" y="0" class="table-num">128元</text>
+          <text x="1000" y="0" class="table-num profit">70元（35%）</text>
+        </g>
+      </g>
+
+      <g transform="translate(0,68)">
+        <g transform="translate(0,136)">
+          <text x="220" y="0" class="table-text">知秋</text>
+          <text x="520" y="0" class="table-num">368元</text>
+          <text x="760" y="0" class="table-num">238元</text>
+          <text x="1000" y="0" class="table-num profit">130元（35%）</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Divider between groups -->
+    <line x1="28" y1="272" x2="1252" y2="272" class="divider" />
+
+    <!-- 🌳 中端层 -->
+    <g transform="translate(0,286)">
+      <text x="0" y="0" class="group-label">🌳 中端层</text>
+      <g transform="translate(0,28)">
+        <text x="220" y="0" class="table-text">润物</text>
+        <text x="520" y="0" class="table-num">598元</text>
+        <text x="760" y="0" class="table-num">328元</text>
+        <text x="1000" y="0" class="table-num profit">270元（45%）</text>
+      </g>
+      <g transform="translate(0,68)">
+        <text x="220" y="0" class="table-text">璟润</text>
+        <text x="520" y="0" class="table-num">888元</text>
+        <text x="760" y="0" class="table-num">458元</text>
+        <text x="1000" y="0" class="table-num profit">430元（48%）</text>
+      </g>
+      <g transform="translate(0,136)">
+        <text x="220" y="0" class="table-text">惜藏</text>
+        <text x="520" y="0" class="table-num">1280元</text>
+        <text x="760" y="0" class="table-num">640元</text>
+        <text x="1000" y="0" class="table-num profit">640元（50%）</text>
+      </g>
+    </g>
+
+    <line x1="28" y1="512" x2="1252" y2="512" class="divider" />
+
+    <!-- 👑 高层 -->
+    <g transform="translate(0,526)">
+      <text x="0" y="0" class="group-label">👑 高层</text>
+      <g transform="translate(0,28)">
+        <text x="220" y="0" class="table-text">璟藏</text>
+        <text x="520" y="0" class="table-num">1580元</text>
+        <text x="760" y="0" class="table-num">720元</text>
+        <text x="1000" y="0" class="table-num profit">860元（54%）</text>
+      </g>
+      <g transform="translate(0,68)">
+        <text x="220" y="0" class="table-text">君润</text>
+        <text x="520" y="0" class="table-num">2180元</text>
+        <text x="760" y="0" class="table-num">950元</text>
+        <text x="1000" y="0" class="table-num profit">1230元（56%）</text>
+      </g>
+      <g transform="translate(0,136)">
+        <text x="220" y="0" class="table-text">君藏</text>
+        <text x="520" y="0" class="table-num">2680元</text>
+        <text x="760" y="0" class="table-num">1180元</text>
+        <text x="1000" y="0" class="table-num profit">1500元（56%）</text>
+      </g>
+    </g>
+
+    <line x1="28" y1="768" x2="1252" y2="768" class="divider" />
+
+    <!-- 🏆 镇店款 -->
+    <g transform="translate(0,782)">
+      <text x="0" y="0" class="group-label">🏆 镇店款</text>
+      <g transform="translate(0,28)">
+        <text x="220" y="0" class="table-text">天藏</text>
+        <text x="520" y="0" class="table-num">3980元</text>
+        <text x="760" y="0" class="table-num">1680元</text>
+        <text x="1000" y="0" class="table-num profit">2300元（58%）</text>
+      </g>
+      <g transform="translate(0,68)">
+        <text x="220" y="0" class="table-text">玄藏</text>
+        <text x="520" y="0" class="table-num">6980元</text>
+        <text x="760" y="0" class="table-num">2880元</text>
+        <text x="1000" y="0" class="table-num profit">4100元（59%）</text>
+      </g>
+    </g>
+
+    <line x1="28" y1="952" x2="1252" y2="952" class="divider" />
+
+    <!-- 🌌 定制层 -->
+    <g transform="translate(0,968)">
+      <text x="0" y="0" class="group-label">🌌 定制层</text>
+      <g transform="translate(0,28)">
+        <text x="220" y="0" class="table-text">秘境</text>
+        <text x="520" y="0" class="table-num">2万起·面议</text>
+        <text x="760" y="0" class="table-num">面议</text>
+        <text x="1000" y="0" class="table-num">面议（高度定制）</text>
+      </g>
+    </g>
+
+    <!-- Footer note inside card -->
+    <text x="28" y="1050" class="muted">制表说明：渠道赚多少 = 终端建议零售价 - 渠道拿货价；部分百分比为毛利率参考。</text>
+
+  </g>
+
+</svg>
